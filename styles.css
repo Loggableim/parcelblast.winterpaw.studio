@@ -147,24 +147,26 @@ nav a:hover, .footer a:hover { color: var(--cyan); }
 .stores { border-top: 1px solid var(--line); background: var(--surface); }
 .stores__inner { padding-block: clamp(2rem, 5vw, 3.75rem); }
 .stores h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
-.stores__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 1rem 0 0; padding: 0; list-style: none; }
-.stores button {
+.stores__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.stores .store-link {
   display: flex;
   align-items: center;
   gap: .75rem;
   width: 100%;
   height: 100%;
-  padding: .8rem 1rem;
-  border: 1px solid #485063;
+  padding: .95rem 1.15rem;
+  border: 1px solid #6ea1b6;
   border-radius: .65rem;
-  background: #222938;
-  color: #c3c9d4;
+  background: #16283a;
+  color: var(--text);
   font: inherit;
   text-align: start;
-  cursor: default;
+  text-decoration: none;
+  transition: background-color .15s ease, border-color .15s ease;
 }
-.stores button .platform-icon { width: 1.4rem; height: 1.4rem; }
-.stores button small { display: block; color: #a9b1c2; font-size: .875rem; }
+.stores .store-link:hover { background: #203d52; border-color: var(--cyan); }
+.stores .store-link .platform-icon { width: 1.45rem; height: 1.45rem; color: var(--cyan); }
+.stores .store-link small { display: block; color: var(--muted); font-size: .875rem; }
 .imprint { min-height: 60vh; }
 .imprint h1 { font-size: clamp(2.75rem, 7vw, 5rem); }
 .imprint h2 { margin-block: 1.75rem .75rem; font-size: 1.5rem; }

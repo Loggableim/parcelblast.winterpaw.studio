@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090e1e">
-  <meta name="description" content="Hilfe zu Spielmodi, Verbindung und Online-Rangliste von Parcel Blast.">
+  <meta name="description" content="Hilfe zu Spielmodi, Waffenboxen, Challenges, Cloud Save, Verbindung und Online-Rangliste von Parcel Blast.">
   <link rel="canonical" href="https://parcelblast.com/support/">
   <link rel="icon" href="../media/favicon.png" type="image/png">
   <link rel="stylesheet" href="../styles.css">
@@ -23,20 +23,27 @@
     <h1>Support für Parcel Blast</h1>
 
     <section aria-labelledby="spielen">
-      <h2 id="spielen">Spiel starten oder beitreten</h2>
-      <p>Ein Solo-Duell gegen den Bot funktioniert offline. Für LAN-Duelle verbindet euch mit demselben lokalen Netzwerk und verwendet kompatible Spielversionen. Eine Person hostet unter <strong>Mehrspieler</strong>. Die zweite trägt die angezeigte Host-Adresse ein und wählt <strong>Beitreten</strong>.</p>
-      <p>Für ein privates Online-Duell öffnet ihr <strong>Mehrspieler → Serverduell</strong>. Beide verwenden dieselbe Serveradresse und denselben Raumcode mit 4 bis 12 Buchstaben oder Ziffern. Für ein gewertetes Duell startet ihr die Gegnersuche; nach 45 Sekunden ohne menschlichen Gegner übernimmt ein Bot.</p>
-      <p>Die öffentliche Serveradresse ist <code>wss://us1.parcelblast.com</code>. Für Online-Duelle benötigt ihr kompatible Spielversionen und eine Internetverbindung. Die <a href="../leaderboard/">Online-Rangliste</a> zeigt getrennte Wertungen gegen Menschen und Bots.</p>
+      <h2 id="spielen">Spielmodi, Online-Duelle &amp; LAN</h2>
+      <p>Die <strong>12-Etagen-Kampagne</strong> und der adaptive <strong>Solo-Modus</strong> funktionieren komplett offline. Für <strong>LAN-Duelle</strong> verbindet ihr euch mit demselben lokalen WLAN und nutzt kompatible Spielversionen. Eine Person hostet unter <strong>Mehrspieler</strong>; die zweite tritt direkt per <strong>QR-Code-Scanner</strong> oder durch Eingabe der angezeigten Host-IP-Adresse unter <strong>Beitreten</strong> bei.</p>
+      <p>Für ein privates Online-Duell öffnet ihr <strong>Mehrspieler → Serverduell</strong>, erstellt einen achtstelligen Einladungscode (oder teilt Link bzw. QR-Code; auch Raumcodes mit 4 bis 12 Buchstaben oder Ziffern werden unterstützt) und spielt gemeinsam über denselben Server. Für ein gewertetes Online-Duell startet ihr die Gegnersuche; falls innerhalb von 45 Sekunden kein menschlicher Gegner bereitsteht, übernimmt ein passender Bot.</p>
+      <p>Die öffentliche Serveradresse lautet <code>wss://us1.parcelblast.com</code>. Die <a href="../leaderboard/">Online-Rangliste</a> zeigt die aktive <strong>Quartals-Saison</strong> sowie getrennte Wertungen gegen Menschen und Bots.</p>
     </section>
 
-    <section aria-labelledby="glitter">
-      <h2 id="glitter">Glitterbombe üben</h2>
-      <p>Öffne im aktuellen Testbuild <strong>Spielregeln → Glitter üben</strong>. Richte das Paar aus und wirf es nach oben. Die Bombe zündet, wenn sie bei der zweiten oder einer späteren Auflösungswelle an die aufgelöste Gruppe grenzt. Mit <strong>Neu starten</strong> setzt du das Übungsbrett zurück. Deine Wertungen bleiben dabei unverändert.</p>
+    <section aria-labelledby="waffen">
+      <h2 id="waffen">Waffenboxen &amp; Kurier-Eigenheiten üben</h2>
+      <p>Öffne im Spiel <strong>Spielregeln → Waffen üben</strong>. Richte das Paketpaar an der 7×11-Startbahn aus, drehe es und wirf es nach oben. Dort kannst du alle neun Waffenboxen (Glitterbombe, Schüttelkiste, Steinbox, Tiefkühlpaket, Magnetbox, Expresslieferung, Farbbombe, Tornado und Goldenes Paket) ohne Zeitdruck testen. Deine Wertungen bleiben im Übungsmodus unverändert.</p>
+      <p>Alle zwölf Kuriere verfügen in Solo-, Kampagnen-, LAN- und Online-Duellen über eine eigene Signatur-Eigenheit oder Start-Spezialbox, die direkt im Kurier-Auswahlbildschirm beschrieben wird.</p>
     </section>
 
-    <section aria-labelledby="android-update">
-      <h2 id="android-update">Den Android-Testbuild aktualisieren</h2>
-      <p>Eine Test-APK kann nur über eine vorhandene Installation aktualisiert werden, wenn Paketkennung und Signatur zusammenpassen. Falls die Installation scheitert, behalte die vorhandene App und melde die angezeigte Fehlermeldung. Bei einer Deinstallation löscht Android die lokal gespeicherten App-Daten.</p>
+    <section aria-labelledby="challenges-cloud">
+      <h2 id="challenges-cloud">Daily/Weekly Challenges, XP &amp; Cloud-Speicherung</h2>
+      <p>Tägliche und wöchentliche Challenges (Reset jeweils nach UTC) erfassen deinen Spielfortschritt in regulären Duellen und vergeben Spieler-XP für dein globales XP-Level.</p>
+      <p>Dein Fortschritt (gewählter Kurier, Solo-Elo, 12-Etagen-Kampagne, Kurier-Meisterschaft, Spieler-XP/Challenges und Freischaltungen) wird lokal gespeichert und auf unterstützten Plattformen automatisch über die native Cloud-Speicherung (Microsoft Roaming auf Windows bzw. Google Play Games auf Android) mit sicherer Offline-Warteschlange und Konfliktauflösung synchronisiert.</p>
+    </section>
+
+    <section aria-labelledby="updates">
+      <h2 id="updates">Windows-Store &amp; Android-APK aktualisieren</h2>
+      <p>Über den <a href="https://apps.microsoft.com/detail/9NF17ZG3VD9V" target="_blank" rel="noopener">Microsoft Store</a> erhält Windows automatische Updates. Auf Android kann eine direkt heruntergeladene APK von <a href="../android-test/">parcelblast.com/android-test</a> nur über eine bestehende Installation aktualisiert werden, wenn Paketkennung und Signatur übereinstimmen. Bei einer Deinstallation löscht Android lokal gespeicherte App-Daten, sofern sie zuvor nicht über Cloud Save gesichert wurden.</p>
     </section>
 
     <section aria-labelledby="rangliste">
@@ -47,16 +54,17 @@
 
     <section aria-labelledby="kontakt">
       <h2 id="kontakt">Ein Problem melden</h2>
-      <p>Nutze den allgemeinen Website-Kontakt im <a href="../impressum/">Impressum</a>. Gib Gerät, Betriebssystem, Spielversion oder Buildname und den betroffenen Spielmodus an. Beschreibe kurz die Schritte bis zum Fehler, die genaue Meldung und nach Möglichkeit Datum, Uhrzeit und Zeitzone.</p>
+      <p>Nutze den allgemeinen Website-Kontakt im <a href="../impressum/">Impressum</a>. Gib Gerät, Betriebssystem, Spielversion und den betroffenen Spielmodus an. Beschreibe kurz die Schritte bis zum Fehler, die genaue Meldung und nach Möglichkeit Datum, Uhrzeit und Zeitzone.</p>
       <p>Schick bei Bedarf einen kurzen relevanten Protokollausschnitt oder einen Screenshot. Blende vorher IP-Adressen, Raumcodes, Spielernamen und andere persönliche Angaben aus. Passwörter, Installationsschlüssel und Anmeldedaten gehören nicht in die Nachricht.</p>
     </section>
 
     <section lang="en" aria-labelledby="english">
       <h2 id="english">Support in English</h2>
-      <p>Solo play works offline. For LAN, use compatible builds on the same local network. Private online matches require the same server address and room code. Ranked matchmaking falls back to a bot after 45 seconds if no human opponent is found. The public endpoint is <code>wss://us1.parcelblast.com</code>; the <a href="../leaderboard/">online leaderboard</a> separates human and bot ratings.</p>
-      <p>In the current test build, open <strong>Spielregeln → Glitter üben</strong> to practise. The bomb activates when it touches a group clearing in the second or a later wave. Tap <strong>Neu starten</strong> to reset the board. Practice does not affect your ratings.</p>
-      <p>A test APK can update an existing installation only if its package ID and signature match. If an update fails, keep the current app installed and report the error. Uninstalling removes locally stored app data.</p>
-      <p>To remove your own online ranking, leave the match. In your original installation, open <strong>Mehrspieler</strong> and enter the original <code>wss://</code> address in the <strong>Serveradresse</strong> field. Then open <strong>Online-Rangliste</strong>, select <strong>Eigenen Online-Eintrag löschen</strong> and confirm with <strong>Online-Daten löschen</strong>. Current human and bot rankings and the country association are removed; existing backup copies are not immediately changed. If that installation is unavailable, describe the issue through the general <a href="../impressum/">website contact</a>. Include your device, OS, build, game mode and the error message. Remove personal data and connection details from screenshots or logs.</p>
+      <p>The 12-floor Campaign and adaptive Solo mode work offline. For LAN duels, use compatible versions on the same local Wi-Fi network and join via the built-in QR code scanner or the host IP address. Private online matches require the same server address and an invitation code (or QR invite). Ranked matchmaking runs on <code>wss://us1.parcelblast.com</code> and falls back to a skill-matched bot after 45 seconds if no human opponent is found. The <a href="../leaderboard/">online leaderboard</a> displays the active Quarterly Season alongside separate human and bot ratings.</p>
+      <p>Open <strong>How to Play → Practice Weapons</strong> (<strong>Spielregeln → Waffen üben</strong>) in-game to test all nine weapon boxes—including Glitter Bomb, Shake Crate, Stone Crate, Freeze Pack, Magnet Box, Express Delivery, Paint Bomb, Tornado, and Golden Parcel—without time pressure. Practice does not affect your ratings. Every one of the 12 couriers brings a balanced signature quirk into both Solo and competitive modes.</p>
+      <p>Daily and Weekly Challenges reset on UTC boundaries and award player XP toward your account level. Your courier profile, Solo Elo, Campaign floors, Mastery, Challenges/XP, and unlocks are stored locally first and sync via platform-native Cloud Save (Microsoft Roaming on Windows / Google Play Games on Android) with offline queueing and safe conflict merging.</p>
+      <p>Windows builds from the <a href="https://apps.microsoft.com/detail/9NF17ZG3VD9V" target="_blank" rel="noopener">Microsoft Store</a> update automatically. A direct Android APK from <a href="../android-test/">parcelblast.com/android-test</a> can update an existing installation only if package ID and signature match; uninstalling removes local app data unless synced to the cloud.</p>
+      <p>To remove your own online ranking, leave the match. In your original installation, open <strong>Multiplayer</strong> and enter the original <code>wss://</code> address in the <strong>Server address</strong> field. Then open <strong>Online leaderboard</strong>, select <strong>Delete your online entry</strong> and confirm with <strong>Delete online data</strong>. Current human and bot rankings and the country association are removed; existing backup copies are not immediately changed. If that installation is unavailable, describe the issue through the general <a href="../impressum/">website contact</a>. Include your device, OS, version, game mode, and the error message, and redact personal data and connection details from screenshots or logs.</p>
     </section>
   </main>
   <footer class="footer">
